@@ -1,0 +1,8 @@
+a = int(input("Enter the first integer: "))
+b = int(input("Enter the second integer: "))
+
+total = 0
+for n in range(min(a, b), max(a, b) + 1):
+    total += n
+
+print(total)
