@@ -1,0 +1,4 @@
+for n in range(50):
+    print(f"{n:2}", end=" ")
+    if (n + 1) % 10 == 0:
+        print()
