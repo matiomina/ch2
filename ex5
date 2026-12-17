@@ -1,0 +1,7 @@
+line = input("Enter numbers separated by spaces: ")
+numbers = line.split()
+
+for item in numbers:
+    n = float(item)
+    if n > 0:
+        print(n)
