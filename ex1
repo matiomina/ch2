@@ -1,0 +1,7 @@
+value = input("Enter your lucky number: ")
+digits = value[1:] if value[:1] in ("+", "-") else value
+
+if digits.isdigit():
+    print("Thanks, that's an integer.")
+else:
+    print("That is not an integer.")
